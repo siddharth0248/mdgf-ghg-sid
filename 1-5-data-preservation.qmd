@@ -1,0 +1,28 @@
+---
+title: "1.5 Data - Preservation"
+---
+
+This section covers activities associated with long-term care of data including archiving, maintenance, and disposal.
+
+## A1.5.1 Long-Term Data Preservation
+
+**Requirement:** Preserve data for long-term use following community standards and NASA data preservation policy
+
+**Procedure (B1.5.1a):** Verify the degree of preservation compliance required for your project using the Preservation Content Specifications Implementation Guidance (PCS IG) document. [DS]
+
+**GHGC Implementation:**
+
+- TBD - need more guidance on preservation expectations
+- Also see the Data and Information Maintenance and Retirement section in the Operations Plan
+
+**Procedure (B1.5.1b):** Organize access to the preservation content collected as required for the compliance degree identified. [DS]
+
+**GHGC Implementation:**
+
+At a minimum, the following information should be collected:
+
+- Instrument and Platform Description (included in DMP)
+- Metadata (embedded in dataset files)
+- Product quality checks, flags and other quality information (included in dataset guide)
+- Published articles that use the datasets
+- Final checklist that identifies the preservation content for each dataset

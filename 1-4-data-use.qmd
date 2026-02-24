@@ -1,0 +1,18 @@
+---
+title: "1.4 Data - Use/Reuse"
+---
+
+This section covers activities associated with making data usable to stakeholders.
+
+## A1.4.1 Data Versioning Scheme
+
+**Requirement:** Use a clear data versioning scheme to ensure that users are aware of significant changes to data
+
+**Procedure (B1.4.1):** Provide users with dataset change logs [DS +DE]
+
+**GHGC Implementation:**
+
+- Versioning information is provided to end users via the GHGC dataset overview page "Version History" section
+- Additional messaging pertaining to version updates or other significant changes to data may be added as needed (e.g. important update message placed prominently at the top of a page for a temporary time period)
+- GHGC tracks planned dataset version updates to ensure the most recent version of the data is included in the system per the version scheme designed in 1.1
+- The process for handling version updates is documented in the Operations Plan: Version Updates and Dataset Removal section

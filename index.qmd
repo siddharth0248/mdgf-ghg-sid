@@ -1,0 +1,59 @@
+---
+title: "US Greenhouse Gas Center (GHGC) Data Governance Framework"
+subtitle: "mDGF v0.3.0"
+---
+
+## Overview
+
+This document uses the IMPACT modern Data Governance Framework (mDGF) for operation and planning pertaining to the integration of data into the GHGC web portal. The result is an actionable Data Governance Plan for the GHGC which informs open science management, data management, and software management.
+
+## GHGC Governance Components
+
+Core entities (or assets) managed by this plan:
+
+- **Data** - any scientific measurement. This includes Earth observation data, scientific images, model output data, and required reporting data.
+- **Metadata** - structured information about the data
+- **Digital content** - Information provided in digital documents that pertain to data or the scientific process. This includes documentation, algorithms, technical reports, stories, and any ancillary information or work product related to the data.
+- **Code** - a set of instructions used to execute computation i.e. (python programs, notebooks, libraries, run scripts)
+
+Resources managed by this plan:
+
+- **Storage** - where data, code, metadata and information are stored (i.e Object Store (S3) or On Premise)
+
+## GHGC Governance Lifecycle
+
+Data governance lifecycle activities included in this plan:
+
+1. **Planning and Design** - plan & design what needs to be done for the project at each lifecycle phase
+2. **Generation/Curation** - activities associated with collecting, creating, producing, acquiring, and curating core entities
+3. **Sharing** - activities associated with making the core entities discoverable and accessible
+4. **Use/Reuse** - activities associated with making core entities usable to stakeholders
+5. **Preservation** - activities associated with long term care of the core entities
+6. **Monitoring** - periodic assessment of the entities being managed as well as the entire governance process
+
+## The mDGF Structure
+
+The framework consists of three parts, all mapped to each other:
+
+- Requirements
+- Procedures (Data Management Tasks)
+- Automation Recommendations
+
+### Framework Matrix
+
+|                    | 1. Plan/Design | 2. Gen/Curation | 3. Sharing | 4. Use/Reuse | 5. Preservation | 6. Monitoring |
+|--------------------|----------------|-----------------|------------|--------------|-----------------|---------------|
+| **1. Data**        | 1.1            | 1.2             | 1.3        | 1.4          | 1.5             | 1.6           |
+| **2. Metadata**    | 2.1            | 2.2             | 2.3        | 2.4          | 2.5             | 2.6           |
+| **3. Digital Content** | 3.1        | 3.2             | 3.3        | 3.4          | 3.5             | 3.6           |
+| **4. Code**        | 4.1            | 4.2             | 4.3        | 4.4          | 4.5             | 4.6           |
+| **5. Storage**     | 5.1            | 5.2             | 5.3        | 5.4          | 5.5             | 5.6           |
+| **6. People**      | 6.1            | 6.2             | 6.3        | 6.4          | 6.5             | 6.6           |
+
+## Navigation
+
+Use the navigation menu above to explore each section of the framework. Each section contains:
+
+- Requirements (A-series identifiers)
+- Procedures (B-series identifiers)
+- GHGC-specific implementation details

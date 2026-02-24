@@ -1,0 +1,93 @@
+---
+title: "1.3 Data - Sharing"
+---
+
+This section covers activities associated with making data discoverable and accessible.
+
+## A1.3.1 Resolvable Dataset Identifiers
+
+**Requirement:** Ensure dataset identifiers are resolvable
+
+**Procedure (B1.3.1a):** Check that the persistent identifier for the data resolves to the appropriate dataset overview page [DE]
+
+**GHGC Implementation:**
+
+- Prior to a dataset being published on the GHGC portal, a manual check is done to ensure that the DOI for the source dataset provided on the dataset overview page works and resolves to the source dataset overview page
+- Once published on the portal, the DOI URL is routinely checked as part of a site-wide automated URL check
+- If there is any issue resolving the DOI flagged during an automated check, it will be reported to the data provider
+- Schema.org markup is not being utilized at this time, and DOIs on dataset overview pages are not being identified using HTML meta tags
+
+**Procedure (B1.3.1b):** The overview page should use RDFa-lite semantic annotations [DE]
+
+**GHGC Implementation:**
+
+- TBD for GHGC
+
+## A1.3.2 Policy-Based Access
+
+**Requirement:** Ensure policy-based access to data
+
+**Procedure (B1.3.2):** Implement enforcement of access restrictions [as specified in End User License Agreement (EULA) or SPD-41a Open Access] [DE]
+
+**GHGC Implementation:**
+
+- No end user license agreement is needed for data access or use for government generated data, which should include all data made available via the GHGC portal
+- To meet the requirements of SPD-41a, all NASA data provided via the GHGC is openly available and does not require any access restriction or EULA
+
+## A1.3.3 Self-Describing Datasets
+
+**Requirement:** Ensure all shared datasets are self-describing with sufficient structural metadata for data use
+
+**Procedure (B1.3.3):** Use the Climate Forecast (CF) to provide structural metadata [DS + DE]
+
+**GHGC Implementation:**
+
+- All data currently ingested into the GHGC data system are transformed into Cloud Optimized GeoTIFF (COG)
+- A command-line tool called rio-cogeo is used to create and validate COG files
+- GHGC may be able to support NetCDF in the future
+
+## A1.3.4 Accessible Dataset Files
+
+**Requirement:** Ensure all dataset files are accessible (user registration may be required)
+
+### B1.3.4a Check Data Access Links
+
+**Procedure:** Check that data access links are working [DE]
+
+**GHGC Implementation:**
+
+- On each dataset overview page, the DOI link under "Source Data Product Citation" will point to the original source of the data
+- On each dataset overview page there is also an "Access Data" button, with a "Data Browser" option
+- For datasets transformed to COG format, the Data Browser directs to a GHGC data directory where the COG files can be downloaded
+- For data pulled directly from the source, the "Data Browser" button will be a direct link to access the data external from the GHGC data browser
+- Team will develop code to confirm the dataset access link correctly resolves to the dataset files
+- A report will be produced by the code to identify success or failure for each check
+- The code will be run monthly
+
+### B1.3.4b Check Data Access APIs
+
+**Procedure:** Check that data access APIs are working [DE]
+
+**GHGC Implementation:**
+
+- On each dataset overview page there is a "Data Access" > "Data Usage Notebooks" button
+- This directs to a library of sample user notebooks for each dataset, which demonstrate how to access GHGC data using the GHGC STAC API
+- The GHGC service status page can be used to check the health and status of the STAC API
+
+### B1.3.4c Secure Transfer Protocol
+
+**Procedure:** Implement secure transfer protocol access in compliance with U.S. government policy [DE]
+
+**GHGC Implementation:**
+
+The GHGC will only utilize https protocol in compliance with government policy for data and information access.
+
+## A1.3.5 Checksum and Manifest Availability
+
+**Requirement:** Ensure checksum and manifest file is available to users (for users to verify downloaded files)
+
+**Procedure (B1.3.5):** Place the manifest file with data [DE]
+
+**GHGC Implementation:**
+
+The data intake processing and verification report developed for each dataset integrated into the GHGC portal will specify the result of any checksum validation.

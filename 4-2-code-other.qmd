@@ -1,0 +1,58 @@
+---
+title: "4.2-4.6 Code - Other Lifecycle Phases"
+---
+
+This section covers code generation, sharing, use/reuse, preservation, and monitoring.
+
+## 4.2 Generation/Curation
+
+**A4.2.1 Coding Best Practices:** Develop code in accordance with current best practices
+
+**GHGC Implementation:** TBD
+
+**A4.2.2 Code Citability:** Ensure code is citable
+
+**GHGC Implementation:** TBD
+
+## 4.3 Sharing
+
+**A4.3.1 Open Access:** Ensure that the code is openly accessible
+
+**GHGC Implementation:** TBD - most code repos are public
+
+**A4.3.2 Persistent Identifier:** Ensure that the code has a persistent identifier and is discoverable with the data
+
+**GHGC Implementation:** TBD - currently none of the GHGC repos have been assigned a DOI
+
+**A4.3.3 Code Documentation:** Ensure the code is documented
+
+**GHGC Implementation:**
+
+- A "readme" file is provided in each GHGC Github repository
+- "About" text is provided for each GHGC repository
+
+## 4.4 Use/Reuse
+
+**A4.4.1 Recommended Citation:** Ensure a recommended citation is provided for the code
+
+**GHGC Implementation:** TBD - currently none of the GHGC repos have been assigned a DOI
+
+**A4.4.2 Use Constraints:** Ensure code use constraints are provided
+
+**GHGC Implementation:** License is provided in GitHub for the GHGC repos that have been open sourced
+
+## 4.5 Preservation
+
+**A4.5.1 Preserve Code:** Preserve the code associated with the dataset
+
+**GHGC Implementation:** TBD - transformation notebooks or ingest scripts (if applicable) can be included
+
+## 4.6 Monitoring
+
+**A4.6.1 Repository Metrics:** Generate relevant metrics related to the code repository
+
+**GHGC Implementation:** TBD
+
+**A4.6.2 Code Access:** Ensure users have access to the code
+
+**GHGC Implementation:** TBD

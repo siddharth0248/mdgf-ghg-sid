@@ -1,0 +1,51 @@
+---
+title: "2.3-2.6 Metadata - Other Lifecycle Phases"
+---
+
+This section covers metadata sharing, use/reuse, preservation, and monitoring.
+
+## 2.3 Metadata Sharing
+
+Activities associated with making metadata discoverable and accessible.
+
+## 2.4 Metadata Use/Reuse
+
+Activities associated with making metadata usable to stakeholders.
+
+## 2.5 Metadata Preservation
+
+**A2.5.1 Metadata Quality:** Ensure metadata quality is maintained throughout the lifecycle
+
+**GHGC Implementation:**
+
+The information provided by the data provider about a dataset will be verified against the data and the information provided on the website. The GHGC Curation team is responsible for quality checking all metadata content.
+
+**A2.5.3 Retired Data:** If data is retired and no longer accessible, ensure the metadata record and dataset overview page is updated to indicate the data is retired
+
+**GHGC Implementation:** TBD
+
+## 2.6 Metadata Monitoring
+
+**A2.6.1 Metadata Quality Metrics:** Monitor and report metadata quality metrics
+
+**GHGC Implementation:**
+
+- Currently for GHGC, a manual process is followed where the information provided by the data provider will be verified against the data and the information provided on the website
+- The GHGC team will utilize the STAC best practices document in STAC development
+
+**A2.6.2 Schema Changes:** Monitor changes to the metadata schema used
+
+**GHGC Implementation:**
+
+- The STAC schema Version 1.0.0 is currently used (latest version)
+- Checks for new STAC schema updates will be made on a semi-annual basis
+- The work needed to update all existing STAC records will be assessed and balanced against the STAC schema changes
+- Highly relevant changes will be implemented in the GHGC STAC
+
+**A2.6.3 Controlled Vocabularies:** Monitor changes to controlled vocabularies
+
+**GHGC Implementation:**
+
+- Partner names and 'thematics' (sector) are controlled vocabulary lists that the GHGC maintains internally
+- No external controlled vocabulary services are in use at the time of this document creation
+- The GCMD provider and science keywords controlled vocabulary may be implemented later in the project

@@ -1,0 +1,57 @@
+---
+title: "3.1 Digital Content - Planning and Design"
+---
+
+This section covers planning and design for digital content (documentation, algorithms, technical reports, stories).
+
+## A3.1.1 Information Needed
+
+**Requirement:** Determine the information that is needed to describe and use the data
+
+**Procedure (B3.1.1):** Identify the minimum information needed to support the use of the data [DS]
+
+**Information includes:**
+
+- How the data was collected or generated
+- How to use the data
+- Important contextual information
+- Any Disclaimer information
+- Any project specific acknowledgement text
+
+**GHGC Implementation:**
+
+The GHGC does not produce any data, but rather highlights and makes available a curated collection of existing datasets. The process includes:
+
+- Data providers complete a data intake form requesting needed information
+- Any missing information is further requested through conversation and email
+- All information is collected in a dataset document (website information form)
+- If an algorithm is used to produce the dataset, the ATBD link (if available) is included
+- A data quality indicator and a tag of data type (research, regulatory, operational) is included
+- Each dataset is accompanied by a sample user notebook showing how to access and visualize the data
+- A disclaimer provided by the data provider is placed on each dataset overview page
+
+## A3.1.2 Information Retention
+
+**Requirement:** Define how the information will be retained
+
+**Procedure (B3.1.2a):** Create a retention plan for documentation and information/digital content [DS]
+
+**GHGC Implementation:**
+
+- All project and dataset documents are managed on Google Drive and GitHub
+- All code and code documentation is managed on the GHGC GitHub and is publicly accessible
+- Digital content is assessed on an annual basis
+- All project documentation is retained - any documentation that becomes out of date remains on Google Drive in "Archived" folders and is labeled as "Archived"
+
+## A3.1.3 Object Citation
+
+**Requirement:** Define the object citation
+
+**Procedure (B3.1.3):** Work with the creators and others to come to a consensus on how the object should be cited [DS]
+
+**GHGC Implementation:**
+
+- Only existing public documents that already have a citation are referenced
+- The citation is not changed and is referenced as needed in documentation and on the GHGC portal
+- All creators (data providers or document providers) are notified of the object's inclusion in the GHGC
+- The dataset providers approve all content on the data overview page prior to it being published on the website

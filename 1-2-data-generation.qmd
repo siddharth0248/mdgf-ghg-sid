@@ -1,0 +1,99 @@
+---
+title: "1.2 Data - Generation/Curation"
+---
+
+This section covers data generation and curation activities including collection, creation, production, acquisition, curation, ingestion, and storage.
+
+## A1.2.1 Complete and Accurate Ingest
+
+**Requirement:** Ensure complete and accurate ingest of data
+
+### B1.2.1a Obtain Manifest File
+
+**Procedure:** Obtain a manifest file from the data provider containing total file numbers and checksums using SHA algorithm (minimum SHA256) [DE]
+
+**GHGC Implementation:**
+
+- Each data provider is requested to provide GHGC with a list of files and checksum values
+- This list is placed in the same directory as the data to be retrieved, or is sent with files delivered
+- Manifest file is a text document indicating the total number of files followed by file names and checksums
+
+### B1.2.1b Confirm File Numbers
+
+**Procedure:** Confirm number of ingested files matches source [DE]
+
+**GHGC Implementation:**
+
+- Part of the GHGC data ingest includes an automated check that the number of delivered or downloaded files match the total number indicated in the manifest file
+- Results are provided in the GHGC Dataset Intake Report
+
+### B1.2.1c Perform Checksums
+
+**Procedure:** Perform checksums and confirm match to source [DE]
+
+**GHGC Implementation:**
+
+- GHGC will derive the checksums for each file (delivered or downloaded)
+- Code will be used to compare calculated checksum against value in manifest file
+- Any code used to move an obtained file within the GHGC system must include recalculation of the checksum and confirmation of matched values
+- The results and any errors found are provided in the GHGC Dataset Intake Report
+
+### B1.2.1d Generate Ingest Report
+
+**Procedure:** Generate an ingest report [DE]
+
+**GHGC Implementation:**
+
+- An ingest report serves as a receipt verifying that the ingested data matches the manifest file from the data provider
+- It includes a list of files with checksums, data volume, and date/time of ingest
+- The report is in JSON format with key/value pairs
+- All GHGC data providers receive a Dataset Intake Report for review once data ingest is complete
+- The report is also publicly available from the dataset overview page
+
+## A1.2.2 Complete and Accurate Production
+
+**Requirement:** Ensure complete and accurate production of data
+
+### B1.2.2a Create Checksums During Production
+
+**Procedure:** Create checksums/manifest file during data ingestion [DE]
+
+**GHGC Implementation:**
+
+If the GHGC transforms the data or uses the data to create a new merged product, a file manifest document will be generated and stored with the newly generated data files.
+
+### B1.2.2b Perform Quality Checks
+
+**Procedure:** Perform planned science quality checks for the data produced before release [DE]
+
+**GHGC Implementation:**
+
+All planned quality checks will be performed and shared with the data provider prior to public release. The GHGC will work with the data provider to resolve any issue that arises during quality checking prior to release.
+
+## A1.2.3 Validate Requirements
+
+**Requirement:** Validate that Planning and Design requirements (from Section A1.1) are met for data ingest and/or production
+
+**Procedure (B1.2.3):** Perform review demonstrating implementation has met the defined requirements from the planning phase [DE]
+
+**GHGC Implementation:**
+
+- Action: develop a pre-release checklist
+- Verify data format, file naming conventions, and all other requirements from Section 1.1
+
+## A1.2.4 Persistent Identifiers
+
+**Requirement:** Ensure datasets are assigned persistent identifiers and cross-referenced if appropriate
+
+**Procedure (B1.2.4):** Include the persistent identifier (e.g. DOI) in the dataset metadata [DS]
+
+**GHGC Implementation:**
+
+- Every dataset presented in the GHGC will have a DOI resolving to a dataset landing page
+- For data with an existing DOI, the landing page is hosted by the organization providing the data
+- No data will be incorporated into the GHGC until it has a DOI minted by the data provider
+- Dataset landing pages must be publicly available at the time of data release in the GHGC
+- Transformed data in the GHGC will not be given a new DOI, but will indicate to users the source dataset DOI
+- DOI resolution to the source dataset landing page will be confirmed once per quarter
+- If a unique new dataset is created as part of the GHGC, then the GHGC team that created the product will be responsible for minting a DOI and supporting a landing page
+- Content of GHGC overview pages must meet the minimal requirements stated in section B1.1.15

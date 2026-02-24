@@ -1,0 +1,85 @@
+---
+title: "3.2-3.6 Digital Content - Other Lifecycle Phases"
+---
+
+This section covers digital content generation, sharing, use/reuse, preservation, and monitoring.
+
+## 3.2 Generation/Curation
+
+**A3.2.1 Gather or Create Information:** Gather or create the information needed to describe and use the data
+
+**GHGC Implementation:**
+
+- Every data provider completes the data intake form
+- All information needed for use of the data is provided on the dataset overview page
+- A sample user Jupyter notebook is created for each dataset
+- An automated link checker is utilized biweekly to confirm dataset overview page links remain operational
+
+## 3.3 Sharing
+
+**A3.3.1 Open Access:** All the information and documents should be openly accessible
+
+**GHGC Implementation:**
+
+All GHGC information will be openly accessible, including dataset overview information, data intake processing verification reports, transformation scripts, user notebooks, and data ingest flow diagrams.
+
+**A3.3.1b 508 Compliance:** Ensure all web content is 508 compliant
+
+**GHGC Implementation:**
+
+- The GHGC Center is an instance of the VEDA code base that is already 508 compliant
+- Any additions or modifications will be checked for 508 compliance before implementation
+- Compliance is confirmed annually
+
+**A3.3.3 Persistent Identifiers:** All documents should be assigned a persistent identifier
+
+**GHGC Implementation:**
+
+- Out of scope: Notebooks, Data transformation reports, Data intake reports, ATBDs or User Guides shared by the data provider
+- In scope: "Discoveries"/stories should get a DOI
+
+**A3.3.4 Open License:** Ensure documents are assigned an open license
+
+**GHGC Implementation:**
+
+- The GHGC will ensure open access for all documents
+- All information and documents provided by the GHGC will have the Creative Commons Attribution 4.0 International license applied
+- The license will be shown on the GHGC website footer
+
+## 3.4 Use/Reuse
+
+**A3.4.1 Versioning:** Use a clear versioning scheme for documents
+
+**GHGC Implementation:** TBD
+
+## 3.5 Preservation
+
+**A3.5.1 Preserve Information:** Preserve all the information associated with the dataset
+
+**GHGC Implementation:**
+
+- All data added to the GHGC will remain in the center until either replaced by a newer version or the curation process suggests removal
+- For retired data, the data card in the GHGC data catalog will be removed from public view
+- The data overview page will be available in a separate retired data web page
+- All related content must be gathered and placed with the retired data
+
+## 3.6 Monitoring
+
+**A3.6.1 Review and Maintain:** Develop a plan to review and maintain information and documentation
+
+**GHGC Implementation:**
+
+The GHGC team will perform the following automated routine checks:
+
+- Check DOI resolution to data overview page on a monthly basis (link checker)
+- Check link resolution for all links contained within GHGC web pages on a monthly basis
+- Review baselined project documentation annually
+- Update living project documents annually
+- Confirm access to notebooks and test that notebooks still function as intended at least twice per year and every time a dataset gets updated
+
+**A3.6.2 Usage Statistics:** Monitor usage statistics of documents
+
+**GHGC Implementation:**
+
+- GHGC documents are not currently being tracked or archived with Zenodo
+- GHGC Portal metrics are tracked with Google Analytics

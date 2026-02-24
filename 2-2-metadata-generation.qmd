@@ -1,0 +1,15 @@
+---
+title: "2.2 Metadata - Generation/Curation"
+---
+
+This section covers metadata generation and curation activities.
+
+## A2.2.1 Metadata Specification
+
+**Requirement:** Provide the metadata specification information in the collection level metadata
+
+**Procedure (B2.2.1b):** STAC - Populate the 'stac_version' element [DS]
+
+**GHGC Implementation:**
+
+The GHGC STAC catalog includes the stac_version element in all collection records, indicating STAC specification version 1.0.0.

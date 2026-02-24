@@ -1,0 +1,106 @@
+---
+title: "2.1 Metadata - Planning and Design"
+---
+
+This section covers planning and design requirements for metadata management.
+
+## A2.1.1 Standard Metadata Schema
+
+**Requirement:** Adhere to a standard metadata schema for dataset (collection) and file (granule) level metadata
+
+**Procedure (B2.1.1):** Utilize the UMM or STAC schema [DS + DE]
+
+**GHGC Implementation:**
+
+GHGC utilizes the STAC Spec.
+
+## A2.1.2 Mandatory Metadata Elements
+
+**Requirement:** Support mandatory metadata elements in the selected schema
+
+**Procedure (B2.1.2a):** UMM - Ensure that the metadata schema includes mandatory fields [DS]
+
+**Procedure (B2.1.2b):** STAC - Ensure that the metadata schema includes the following: [DS]
+
+**STAC Collection-Level mandatory fields:**
+- type
+- stac_version
+- id
+- description
+- license
+- extent
+- links
+
+**STAC Granule(Item)-Level mandatory fields:**
+- type
+- stac_version
+- id
+- geometry
+- bbox
+- properties
+- links
+- assets
+
+**GHGC Implementation:**
+
+The GHGC STAC catalog includes all required Collection and Item elements.
+
+## A2.1.3 Standard Dataset Naming
+
+**Requirement:** Utilize a standard dataset naming convention
+
+**Procedure (B2.1.3):** Use the ARC guidelines when developing a dataset naming convention [DS]
+
+**GHGC Implementation:**
+
+The GHGC uses the dataset title provided by the agency/approved by the agency data provider.
+
+## A2.1.4 Additional Metadata Fields
+
+**Requirement:** Identify any needed additional metadata fields for specific projects
+
+**Procedure (B2.1.4b):** STAC - Review the available STAC extensions [DE]
+
+**GHGC Implementation:**
+
+See GHGC Metadata Requirements for a list of currently implemented STAC extensions.
+
+Extensions should be selected using the following criteria:
+- Relevance to the data being described
+- Maturity of the STAC extension (pilot, candidate or stable)
+
+## A2.1.5 Access Control Fields
+
+**Requirement:** Incorporate any access control fields into the metadata, as required
+
+**Procedure (B2.1.5b):** STAC - The best practice for providing Access Constraints using the STAC Collection spec is still TBD [DS + DE]
+
+**GHGC Implementation:**
+
+- We anticipate that all data incorporated into the GHGC will be public and will not have any access constraints
+- GHGC may use the STAC 'license' field to indicate the open license
+
+## A2.1.6 Dataset Citation
+
+**Requirement:** Define the dataset citation
+
+**Procedure (B2.1.6):** Work with the data provider, the principal investigator (PI), or others to come to a consensus on how the dataset should be cited [DS]
+
+**Citation should include:**
+- Author(s) or project name(s)
+- Date published
+- Title
+- Release version
+- Repository
+- DOI
+- Access date
+- Resource type: [dataset]
+
+**GHGC Implementation:**
+
+- As part of the data intake process, the data provider is asked to provide a dataset citation
+- The source dataset will be cited on the dataset overview page in the GHGC website
+- The source dataset citation is not changed and is placed in full on the overview page
+- All data providers are notified of the object's inclusion in the GHGC
+- The dataset providers approve all content on the data overview page prior to public access
+- If no dataset citation is provided or clearly listed at the data source, the GHGC will work with the data provider to develop a dataset citation

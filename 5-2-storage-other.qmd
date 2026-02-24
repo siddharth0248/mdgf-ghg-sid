@@ -1,0 +1,51 @@
+---
+title: "5.2-5.6 Storage - Other Lifecycle Phases"
+---
+
+This section covers storage generation, sharing, use/reuse, preservation, and monitoring.
+
+## 5.2 Generation/Curation
+
+**A5.2.1 Create S3 Bucket Structure:** Create the S3 Bucket structure
+
+**GHGC Implementation:** TBD (see naming convention sections above)
+
+**A5.2.2 Create Storage Environments:** Create the data storage environments indicated in the storage plan
+
+**GHGC Implementation:** TBD
+
+**A5.2.3 Create Retention Rules:** Create storage policy for retention rules
+
+**GHGC Implementation:** TBD
+
+**A5.2.4 Egress Controls:** Create AWS policies for controlling the volume of data that end users or applications may download
+
+**GHGC Implementation:**
+
+The GHG Center can leverage CloudFront or AWS Web Application Firewall (WAF) to control access and enforce rate limits for S3 download.
+
+## 5.3 Sharing
+
+**A5.3.1 Access Permissions:** Develop access permissions for different S3 buckets (sandbox, prod etc)
+
+**GHGC Implementation:** TBD (check with the development team)
+
+## 5.4 Use/Reuse
+
+N/A
+
+## 5.5 Preservation
+
+**A5.5.1 Retiring Data:** Adhere to storage policy for retiring data
+
+**GHGC Implementation:**
+
+TBD - states that retired data will be deleted from S3 storage, although in practice we have been keeping everything until we get approval on this process.
+
+## 5.6 Monitoring
+
+**Requirement:** Monitor storage metrics and performance
+
+**GHGC Implementation:**
+
+Storage monitoring is conducted on a regular basis as part of the overall operational monitoring described in the Operations Plan.

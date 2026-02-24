@@ -1,0 +1,57 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "GHGC Data Governance Framework"
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "1. Data"
+        menu:
+          - text: "1.1 Planning and Design"
+            href: 1-1-data-planning.qmd
+          - text: "1.2 Generation/Curation"
+            href: 1-2-data-generation.qmd
+          - text: "1.3 Sharing"
+            href: 1-3-data-sharing.qmd
+          - text: "1.4 Use/Reuse"
+            href: 1-4-data-use.qmd
+          - text: "1.5 Preservation"
+            href: 1-5-data-preservation.qmd
+          - text: "1.6 Monitoring"
+            href: 1-6-data-monitoring.qmd
+      - text: "2. Metadata"
+        menu:
+          - text: "2.1 Planning and Design"
+            href: 2-1-metadata-planning.qmd
+          - text: "2.2 Generation/Curation"
+            href: 2-2-metadata-generation.qmd
+          - text: "2.3-2.6 Other Phases"
+            href: 2-3-metadata-other.qmd
+      - text: "3. Digital Content"
+        menu:
+          - text: "3.1 Planning and Design"
+            href: 3-1-content-planning.qmd
+          - text: "3.2-3.6 Other Phases"
+            href: 3-2-content-other.qmd
+      - text: "4. Code"
+        menu:
+          - text: "4.1 Planning and Design"
+            href: 4-1-code-planning.qmd
+          - text: "4.2-4.6 Other Phases"
+            href: 4-2-code-other.qmd
+      - text: "5. Storage"
+        menu:
+          - text: "5.1 Planning and Design"
+            href: 5-1-storage-planning.qmd
+          - text: "5.2-5.6 Other Phases"
+            href: 5-2-storage-other.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc-depth: 3

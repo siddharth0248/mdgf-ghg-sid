@@ -1,0 +1,93 @@
+---
+title: "5.1 Storage - Planning and Design"
+---
+
+This section covers planning and design for storage resources.
+
+## A5.1.1 Storage Metrics
+
+**Requirement:** Define storage metrics to be collected
+
+**Procedure (B5.1.1):** Implement bucket inventories and associated detailed metrics [DE]
+
+**GHGC Implementation:**
+
+The GHGC MSFC team will collect the following storage metrics on a quarterly basis:
+
+**Access Types:**
+- Public
+- Protected
+- Private
+
+**Storage Types:**
+- Standard access (available always)
+- Infrequent access (small latency involved)
+- Glacier (require manual restore) - retired data
+- Deep Archive
+
+**Metrics to be monitored:**
+- Size of storage by storage type
+- Frequency of access by datasets and total for project
+- Remaining space vs cost budget comparisons
+- Storage/Access vs Costs per availability zone
+- Access failure metrics (200, 300, 400, 500)
+
+## A5.1.2 Cost Estimates
+
+**Requirement:** Develop storage and egress cost estimates
+
+**Procedure (B5.1.2):** Use data sheet to generate storage and egress costs [DE]
+
+**GHGC Implementation:**
+
+The GHG Center uses the AWS Cost and Usage Report (CUR) service to monitor the cost of various AWS services, including S3 and egress costs.
+
+## A5.1.3 S3 Bucket Structure
+
+**Requirement:** Define the S3 Bucket structure including the naming convention, tagging, logs, etc.
+
+**Procedure (B5.1.3):** Adopt best practices for key aspects of cloud storage [DS + DE]
+
+**GHGC Implementation:**
+
+- The GHGC utilizes S3 storage and RDS storage
+- GHGC uses the following naming convention:
+  - Each collection/dataset will have its own S3 "folder", named after the collection
+  - This folder will contain all files associated with that collection
+- GHGC Logs:
+  - An AWS CloudTrail log is associated with S3 data storage to monitor all activities on the bucket
+
+## A5.1.4 Storage Environments
+
+**Requirement:** Define data storage environments needed such as sandbox, development, staging, production
+
+**Procedure (B5.1.4):** Recommend creating a minimum of three storage environments [DE]
+
+**GHGC Implementation:**
+
+The GHG Center has 3 environments:
+- Development (UAH)
+- Staging (SMC)
+- Production (MCP)
+
+All 3 environments are located in 3 different AWS accounts. For more information, see the "Environments" section in the GHGC Operations Plan.
+
+## A5.1.5 Storage Retention Policy
+
+**Requirement:** Define storage policy for retention including the rules for defining which storage class to use and when the storage class should be changed
+
+**Procedure (B5.1.5):** For a rolling archive with capped storage capacity, use information in the best practices document [DE]
+
+**GHGC Implementation:**
+
+- If selected metrics show that the usage for a dataset is below a threshold, then the dataset should be moved to cold storage or deleted
+- Storage class can be changed manually (s3 cli) or by setting bucket specific rules
+- These rules or changes should be cost based (or time based)
+
+## A5.1.6 Retiring Data Policy
+
+**Requirement:** Define storage policy for retiring data
+
+**Procedure (B5.1.6):** The retired dataset should be moved to cold storage or deleted [DE]
+
+**GHGC Implementation:** TBD

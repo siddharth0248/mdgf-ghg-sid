@@ -1,0 +1,80 @@
+---
+title: "4.1 Code - Planning and Design"
+---
+
+This section covers planning and design for code management.
+
+## A4.1.1 Identify Relevant Code
+
+**Requirement:** Identify relevant code associated with the data
+
+**Procedure (B4.1.1a):** Create an inventory of the source code and/or libraries [DS +DE]
+
+**GHGC Implementation:**
+
+All source code is stored in the GHGC GitHub: https://github.com/US-GHG-Center
+
+**Procedure (B4.1.1b):** Determine which code are not restricted and are available for open release [DE]
+
+**GHGC Implementation:**
+
+All GHGC source code is open-source.
+
+## A4.1.2 Code Hosting
+
+**Requirement:** Identify where the code will be hosted
+
+**Procedure (B4.1.2):** Select a source code versioning repository. IMPACT should use GitHub. [DE]
+
+**GHGC Implementation:**
+
+GitHub is the source code versioning repository for the GHGC.
+
+## A4.1.3 Code License
+
+**Requirement:** Select an open, permissive code license in line with open science requirements
+
+**Procedure (B4.1.3):** Use a permissive license with broad acceptance in the science community [DE]
+
+**GHGC Implementation:**
+
+- Individual repositories within the GHGC GitHub will be assigned a license
+- If a repository has been assigned a license, it will be specified under the "About" section of the repository and will have an associated "LICENSE" file
+- Any repository that has been assigned a license will be assigned the "Apache License, Version 2.0"
+
+## A4.1.4 Repository Management Plan
+
+**Requirement:** Identify or develop a plan for how the repository and contributions will be managed long term
+
+**Procedure (B4.1.4a):** Determine if the code should be public versus open source [DS + DE]
+
+**GHGC Implementation:**
+
+TBD - most repos are public, but a few are private
+
+**Procedure (B4.1.4b):** If the code is being managed as an open source repository, develop a plan for managing contributions [DS + DE]
+
+**GHGC Implementation:**
+
+- The GHG Center accepts external code contributions
+- For repositories that accept external code contributions, a "CONTRIBUTING" file is provided with information on the type of content accepted and how to submit content
+
+**Procedure (B4.1.4c):** A code of conduct for the repository should be provided [DS + DE]
+
+**GHGC Implementation:** TBD
+
+## A4.1.5 Open Source Process
+
+**Requirement:** Identify the open source process required for the organization
+
+**Procedure (B4.1.5):** Ensure that NASA's Open Source paperwork has been submitted before code is written [DS]
+
+**GHGC Implementation:** TBD
+
+## A4.1.6 Software Citation
+
+**Requirement:** Define the software citation
+
+**Procedure (B4.1.6):** Work with the code provider, the PI and others to come to a consensus on how the code should be cited [DS]
+
+**GHGC Implementation:** TBD

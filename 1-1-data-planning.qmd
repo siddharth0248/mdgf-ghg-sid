@@ -1,0 +1,270 @@
+---
+title: "1.1 Data - Planning and Design"
+---
+
+This section covers planning and design requirements and procedures for data management in the GHGC.
+
+## A1.1.1 Data Flow Diagram
+
+**Requirement:** Define a data flow diagram with the purpose of identifying data sources and touchpoints for the project and for communicating to data users how data was handled.
+
+**Procedure (B1.1.1):** Create a data flow diagram extending from acquisition/creation to user delivery and add diagram to DMP. [DE]
+
+**GHGC Implementation:**
+
+- Steps for integrating new datasets to the GHG Center are outlined in the Workflow for Adding New Datasets to GHGC
+- Each GHGC dataset has a specific data management workflow diagram accessible via the website dataset overview page for all users to access and examine
+
+## A1.1.2 Touchpoint Agreements
+
+**Requirement:** Develop touchpoint agreements identified in the data flow diagram
+
+**Procedure (B1.1.2):** Create needed touchpoint agreements such as Interface Control Documents (ICDs) / Submission Agreement (SA), Memorandum of Understanding (MOU), or Service Level Agreement (SLA). [DS + DE]
+
+**GHGC Implementation:**
+
+- Agreements are handled at the GHG Center Project Office Management level
+- Currently, no agreements are in place for transferring data to the GHGC
+- The need for agreements are evaluated on a case by case basis
+- If the need for an agreement arises in the future, this document will be updated to include information about the agreements used
+
+## A1.1.3 Standard Data Formats
+
+**Requirement:** Adhere to community accepted standard machine readable data file formats
+
+**Procedure (B1.1.3):** Select standard machine-readable data file format(s) from NASA Approved Data Formats [DS]
+
+**GHGC Implementation:**
+
+All data currently ingested into the GHGC system are natively available or transformed into Cloud Optimized GeoTIFF (COG) format which is listed as an emerging standard.
+
+### Acceptable Formats
+
+**Raster Formats:**
+
+| Format | Preprocessing needed? |
+|--------|----------------------|
+| COG | No, supported by TiTiler |
+| Zarr | No, supported by TiTiler-xarray |
+| NetCDF-4 | No, supported by TiTiler-xarray |
+| HDF5 | No, supported by TiTiler-xarray |
+| GRIB | Yes, convert to COG |
+| GeoTIFF | Yes, convert to COG |
+
+**Vector Formats:**
+
+| Format | Preprocessing needed? |
+|--------|----------------------|
+| GeoJSON | No |
+| Other text-based formats (CSV, GPX, XML, KML) | No |
+| Shapefile | Yes, convert to COG |
+| Geopackage (.gpkg) | No |
+
+## A1.1.4 Dataset Characteristics
+
+**Requirement:** Identify and document all dataset characteristics
+
+**Procedure (B1.1.4):** Create a data sheet using the Data Sheet Template. Add additional data characteristics as needed for each project. [DS]
+
+**GHGC Implementation:**
+
+- The GHGC collects dataset characteristic information in the GHG Center Dataset Information spreadsheet [Internal]
+- A public spreadsheet documents all proposed and approved datasets [External]
+- When working with a new data provider, the GHGC Dataset Intake Form Template is used to collect dataset information
+- Each completed dataset intake form is retained for reference on Google Drive along with other dataset documentation
+
+## A1.1.5 File Naming Conventions
+
+**Requirement:** Adhere to community best practice(s) on data file naming conventions
+
+**Procedure (B1.1.5):** Define and document file naming conventions using the GHRC File Naming convention [DS]
+
+**GHGC Implementation:**
+
+The naming of datasets and routine dataset artifacts within the GHGC system are specified in the GHG Center Naming Conventions document.
+
+**Data File Naming Convention:**
+
+- GHGC utilizes existing dataset file naming conventions from the data provider unless the file naming convention used is confusing, poorly communicative, or missing key information needed to visualize the data within the GHGC system
+- Only if needed, will file names of received datasets be amended
+- If a complete file renaming is needed, then the GHRC file naming convention is used as a guideline
+
+## A1.1.6 Standard Variables
+
+**Requirement:** Adhere to community standard variable names, types, and unit(s), keywords
+
+**Procedure (B1.1.6):** Utilize standard variable(s), types, and unit(s) such as CF convention [DS]
+
+**GHGC Implementation:**
+
+While the use of standard variable names and units is preferred, the GHGC currently does not have any such requirement.
+
+## A1.1.7 Coordinate Systems
+
+**Requirement:** Adhere to community standards for coordinate systems
+
+**Procedure (B1.1.7):** Utilize coordinate reference systems (CRS) from the EPSG registry [DE]
+
+**GHGC Implementation:**
+
+In most cases, the native coordinate system is retained for any data delivered to the GHGC for integration, provided the coordinate system is a standard system. If there is a need to transform to a standard coordinate system, WGS84 is used.
+
+**Recommended CRS:**
+
+- 2-dimensional World Geodetic System 1984 (WGS 84) (Lat/Long): EPSG:4326
+- 3-dimensional WGS 84 (Lat/Long/Elevation): EPSG:4979
+- For polar regions: WGS 84 Arctic Polar Stereographic: EPSG:3995
+
+## A1.1.8 Map Projections
+
+**Requirement:** Adhere to community standards for map projections
+
+**Procedure (B1.1.8):** Utilize map projections from the EPSG registry [DE]
+
+**GHGC Implementation:**
+
+- In most cases, the native projection is retained for any data delivered to the GHGC for integration, provided the projection is a standard projection
+- The data provider may specify the default map projection that the data will display upon first viewing in the exploration & analysis (E&A) map environment
+- Available projections: Globe, Albers, Equal Earth, Equirectangular, Lambert Conformal Conic, Mercator, Natural Earth, Winkel Tripel, Polar North, Polar South
+- Unless otherwise specified, the default projection is Equirectangular
+
+## A1.1.9 Date and Time Formats
+
+**Requirement:** Adhere to community standards for date and time formats
+
+**Procedure (B1.1.9):** Utilize date and time formatting from ISO 8601 [DE]
+
+**GHGC Implementation:**
+
+All date/datetime formatting within the GHGC system will adhere to ISO 8601.
+
+## A1.1.10 Dataset Versioning
+
+**Requirement:** Define a dataset versioning scheme
+
+**Procedure (B1.1.10):** Represent the dataset version with an ordinal identifier (e.g., 1, 2, 3, etc.) that expresses its position in a series of dataset publications. [DE]
+
+**GHGC Implementation:**
+
+- The data version in use by the data provider will be used by GHGC when presenting the data
+- If no version numbering exists, GHGC will label the dataset as v1.0
+- In the GHGC system, decimal numbers indicate minor changes and whole numbers indicate significant product overhaul
+- In the event that a versioning scheme does not already exist, GHGC will work with the data provider to determine the appropriate version number
+
+## A1.1.11 Science Quality Evaluation
+
+**Requirement:** Define a science quality evaluation plan for datasets
+
+**Procedure (B1.1.11):** Develop the characteristics of the science quality evaluation needed for each dataset [DS]
+
+**GHGC Implementation:**
+
+The GHGC implements the following checks:
+
+**Data Transfer Confirmation:**
+
+- Overall checksum report (if used in data transfer)
+- Results from individual checksum file comparisons
+- Report any individual file issues
+
+**Overall Dataset Statistics (transformed data only):**
+
+- Data file reads confirmed
+- Mean, min, max across all files
+- Distribution of values across all data
+- Bounding Box of all data
+- Link to transformation record in Jupyter Notebook
+- All values are in expected range
+
+**Visual Confirmation and Random Sample Checking:**
+
+- Visual example and side by side comparison
+- More detailed statistics for specific files (randomly chosen)
+- Data comparison at a few specific locations
+
+Results are documented in a Dataset Intake Processing and Verification Report shared with the data provider and made publicly accessible in the GHGC_docs GitHub repository.
+
+## A1.1.12 Data Retention Plan
+
+**Requirement:** Develop a data retention plan including a process for when and how data will be sunset
+
+**Procedure (B1.1.12):** Create a data retention plan that includes information about the end of project preservation plan and rolling archive plans. [DS]
+
+**GHGC Implementation:**
+
+- Generally, the GHGC does not serve as a data archive and whenever possible, data is obtained directly from a publicly available source
+- In some cases, the source data needs to be modified to meet GHGC system requirements
+- Data Retention Plan: The GHGC will retain any data, where the GHGC is the sole archive for that data, for the lifespan of the GHGC or unless the owning data provider and/or GHGC project management indicates that the data is obsolete
+- Sunsetting Data: Retired data remains accessible in the GHGC S3 data store and in the GHGC STAC catalog, but is removed from the web portal
+- For version updates, a "Version History" section on the dataset overview page indicates the change and provides information on how to access previous versions
+
+## A1.1.13 Metrics Collection
+
+**Requirement:** Define metrics to be collected along various dimensions
+
+**Procedure (B1.1.13):** Develop a metrics implementation plan. [DE]
+
+**GHGC Implementation:**
+
+An explanation of the GHGC's metrics and monitoring activities are maintained in the Operations Plan.
+
+**Recommended minimum metrics:**
+
+- Data Use Metrics: dataset Search frequency, S3 Bucket Access frequency, Data download counts
+- Information/Data Profile: Data completeness, Metadata completeness, Data lineage completeness
+- Data Quality: Checksum validation
+- Data Processing: Processing time, Processing throughput, Error rate, Resource utilization
+- Ingest: Ingest rate, Ingest completeness/volume, Ingest error rate
+- Data Access APIs/Services: Service availability, Service usage, Service response time, Service error rate
+
+## A1.1.14 Data License
+
+**Requirement:** Identify the most appropriate data license for the dataset
+
+**Procedure (B1.1.14):** If there are no other restrictions, SMD scientific data should be released with a Creative Commons Zero license. [DS]
+
+**GHGC Implementation:**
+
+- It is the policy of the GHGC that all contributed datasets be openly and freely available
+- GHGC licensing policy and guidance is summarized in the Licensing Recommendations document
+- The dataset license is one of the criteria used to evaluate a dataset for inclusion in the GHGC
+- The license as identified by the data provider is listed on the dataset overview page on the GHGC website
+- The license is also included in the dataset's STAC metadata record using the applicable SPDX license code
+
+## A1.1.15 Dataset Overview Page
+
+**Requirement:** Determine content and format for the dataset overview page
+
+**Procedure (B1.1.15):** Design dataset overview page format and content. [DS]
+
+**GHGC Implementation:**
+
+The data catalog on the GHGC website provides access to an overview page for each included dataset containing at minimum:
+
+- Dataset Title (Long name)
+- Dataset Description
+- Partner Agency(s) and Logo(s)
+- Data Specs: Temporal Extent and Resolution, Spatial Extent and Resolution, Data Units, Data Type, Data Latency
+- Data Version/Version History (within GHGC)
+- Source Dataset Citation
+- Disclaimer text
+- Key Publications
+- Acknowledgements
+- License
+- Data Stewardship Document Links
+- Link to visualize data
+- Link to access the data
+
+## A1.1.16 API-Based Data Access
+
+**Requirement:** Determine whether API-based data access is needed & if so, identify an API standard
+
+**Procedure (B1.1.16a):** Refer to your system design as to whether an API-based data access is needed. [DE]
+
+**GHGC Implementation:**
+
+- API-based data access is provided for the GHGC via a STAC API for raster datasets, and via a Features API for vector data
+- GHGC uses a dynamic tiling service called TiTiler for data visualization on the web portal
+- The STAC API is fully aligned with OGC API - Features Version 1.0
+- The Features API is compliant with OGC Features (WFS3 and MVT API) and supports OGC Tiles
+- TiTiler supports OGC Web Map Tile Service (WMTS)

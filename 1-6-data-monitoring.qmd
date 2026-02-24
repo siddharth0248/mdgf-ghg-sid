@@ -1,0 +1,50 @@
+---
+title: "1.6 Data - Monitoring"
+---
+
+This section covers periodic assessment of data and the governance process.
+
+## A1.6.1 Data Usage Metrics
+
+**Requirement:** Collect/monitor/report data usage metrics
+
+**Procedure (B1.6.1a):** Implement metrics collection procedures [DE]
+
+**GHGC Implementation:**
+
+Data usage metrics for the GHGC are collected in a Grafana dashboard.
+
+**Procedure (B1.6.1b):** Produce on a routine basis the metrics reports and distribute, quarterly reports recommended [DE]
+
+**GHGC Implementation:**
+
+- Data usage metrics were previously reported monthly, but are currently not requested as a part of routine reporting
+- If the reporting requirement changes, GHGC continues to collect data usage metrics and can reinstate reporting at any time
+- The Grafana dashboard can be used to obtain historical data usage metrics
+
+## A1.6.2 Data Quality Metrics
+
+**Requirement:** Collect/monitor data quality metrics
+
+**GHGC Implementation:**
+
+The same procedures apply as A1.6.1 - monitoring data file quality is part of the overall metrics collection.
+
+## A1.6.3 Data Ingest and Production Metrics
+
+**Requirement:** Monitor data ingest and/or production metrics, as appropriate
+
+**GHGC Implementation:**
+
+The same procedures apply as A1.6.1 - monitoring data ingest is part of the overall metrics collection.
+
+## A1.6.4 Periodic Review of Metrics
+
+**Requirement:** Conduct periodic review of metrics
+
+**Procedure (B1.6.4):** Review metrics routinely to assess operational performance [DS + DE]
+
+**GHGC Implementation:**
+
+- All operational metrics and monitoring is checked on a monthly basis (e.g. link status, data ingests, website performance and lighthouse score, etc.)
+- Details about what GHGC monitors and the frequency of monitoring can be found in the Operations Plan
